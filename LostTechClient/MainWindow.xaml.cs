@@ -19,7 +19,7 @@ namespace LostTechClient
         public MainWindow()
         {
             InitializeComponent();
-            client.DefaultRequestHeaders.Add("X-Student-Id", "student20");
+            client.DefaultRequestHeaders.Add("X-Student-Id", "student12");
 
             // Автозагрузка данных при открытии окна
             Loaded += (s, e) => All_Click(null, null);
